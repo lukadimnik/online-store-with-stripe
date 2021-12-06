@@ -1,5 +1,4 @@
 import { useState, useEffect } from "react";
-import useFetch from '../helpers/UseFetch';
 import Product from './Product';
 import Loader from './UI/Loader';
 import axios from 'axios';
@@ -14,7 +13,7 @@ interface StoreProduct {
 }
 
 const Products = () => {
-    const [products, setProducts]: [StoreProduct[], any] = useState([]);
+    const [products, setProducts] = useState<StoreProduct[]>([]);
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {

@@ -1,4 +1,9 @@
-const ProductDetailInfo = ({ price, description }) => {
+interface ProductDetailInfoProps {
+    description: string;
+    price: number;
+}
+
+const ProductDetailInfo = ({ price, description }: ProductDetailInfoProps) => {
     return <><p>
         {description} sold at <strong>${price}</strong> per piece.
     </p>

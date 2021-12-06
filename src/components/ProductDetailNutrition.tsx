@@ -1,6 +1,11 @@
-import React from "react";
+interface ProductDetailNutritionProps {
+    protein: number;
+    carbs: number;
+    fat: number;
+    salt: number;
+}
 
-export default function ProductDetailNutrition(props) {
+const ProductDetailNutrition = (props: ProductDetailNutritionProps) => {
     console.log(props)
     return <table className="table table-nutrition">
         <thead>
@@ -29,3 +34,5 @@ export default function ProductDetailNutrition(props) {
         </tbody>
     </table>;
 }
+
+export default ProductDetailNutrition;
