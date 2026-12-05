@@ -6,7 +6,17 @@
             "image": "https://res.cloudinary.com/dbfn5lnvx/image/upload/q_auto/v1607769454/react-tutorial/products/final/cheese.png",
             "name": "Cheese",
             "price": 10,
-            "price_id": "price_1HuavSGuhXEITAut56IgndJf"
+            "price_id": "price_1HuavSGuhXEITAut56IgndJf",
+            "nutrition": {
+                "calories": 100,
+                "fat": 5.5,
+                "carbs": 6,
+                "protein": 4
+            },
+            "storage": {
+                "shelfLife": 5,
+                "storageTemp": 15
+            }
         },
         {
             "description": "200ml milk bottle",
@@ -14,7 +24,17 @@
             "image": "https://res.cloudinary.com/dbfn5lnvx/image/upload/q_auto/v1607769454/react-tutorial/products/final/milk.png",
             "name": "Milk",
             "price": 5,
-            "price_id": "price_1HxVriGuhXEITAutt5KUKo2V"
+            "price_id": "price_1HxVriGuhXEITAutt5KUKo2V",
+            "nutrition": {
+                "calories": 100,
+                "fat": 5.5,
+                "carbs": 6,
+                "protein": 4
+            },
+            "storage": {
+                "shelfLife": 5,
+                "storageTemp": 15
+            }
         },
         {
             "description": "1 piece of tomato",
@@ -22,7 +42,17 @@
             "image": "https://res.cloudinary.com/dbfn5lnvx/image/upload/q_auto/v1607769454/react-tutorial/products/final/tomato.png",
             "name": "Tomato",
             "price": 2.75,
-            "price_id": "price_1HxW4YGuhXEITAutgcWugXH7"
+            "price_id": "price_1HxW4YGuhXEITAutgcWugXH7",
+            "nutrition": {
+                "calories": 100,
+                "fat": 5.5,
+                "carbs": 6,
+                "protein": 4
+            },
+            "storage": {
+                "shelfLife": 5,
+                "storageTemp": 15
+            }
         },
         {
             "description": "500g pineapple",
@@ -30,7 +60,17 @@
             "image": "https://res.cloudinary.com/dbfn5lnvx/image/upload/q_auto/v1607769454/react-tutorial/products/final/pineapple.png",
             "name": "Pineapple",
             "price": 3.25,
-            "price_id": "price_1HxW59GuhXEITAutCwoYZoOJ"
+            "price_id": "price_1HxW59GuhXEITAutCwoYZoOJ",
+            "nutrition": {
+                "calories": 100,
+                "fat": 5.5,
+                "carbs": 6,
+                "protein": 4
+            },
+            "storage": {
+                "shelfLife": 5,
+                "storageTemp": 15
+            }
         }
     ]
 }
